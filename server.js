@@ -10,8 +10,15 @@ app.post("/api/notes" , function(req,res){
     notes.push(data)
 
     res.status(201).json({
-        "message" : "note created succesfully",
+        "message" : "note created successfully",
         "note" : data
+    })
+})
+
+app.get("/api/notes" , function(req,res){
+    res.status(200).json({
+        "message" : "notes fetched successfully",
+        "notes" : notes
     })
 })
 
